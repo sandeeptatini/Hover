@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Hover Text</title>
+    <style>
+        body {
+    margin: 0;
+    background: black;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+.card {
+    width: 280px;
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid white;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.overlay {
+    position: absolute;
+    inset: 0;
+    background-color: #b7dfe8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    opacity: 0;
+}
+.card:hover img {
+    opacity: 0;
+}
+
+.card:hover .overlay {
+    opacity: 1;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="gallery">
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDvr6_EDnBaw-9QCbVa9oMXI1hkTgwlnMOKw&s" alt="">
+        <div class="overlay">HIT-3</div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/a6/fe/7c/a6fe7cad77144fa207d68ed1bc0a12b4.jpg" alt="">
+        <div class="overlay">Hi Nanna</div>
+    </div>
+
+    <div class="card">
+        <img src="https://www.sakshi.com/gallery_images/2024/08/29/saripodhaa%20sanivaaram%20movie%20hd%20stills_3.jpg" alt="">
+        <div class="overlay">Saripodha Saanivaram</div>
+    </div>
+
+    <div class="card">
+        <img src="https://m.media-amazon.com/images/M/MV5BMzQ4YWM4ZDEtOGNjYS00ZjAyLTk5MmYtNzgxM2U2YzE4ZTllXkEyXkFqcGc@._V1_.jpg" alt="">
+        <div class="overlay">Ninnu Kori</div>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsHTQ1N4YEEPW-aHQZ7talu1U2Qj6w1FYmoQ&s" alt="">
+        <div class="overlay">Jersey</div>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/e5/92/65/e592650bb0da53d2e9ba41d3a9f7325e.jpg" alt="">
+        <div class="overlay">EEga</div>
+    </div>
+</div>
+
+</body>
+</html>
